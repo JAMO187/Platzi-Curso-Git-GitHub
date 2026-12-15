@@ -130,5 +130,24 @@ origin/main: Especifica que deseas fusionar los cambios de la rama remota main (
 ```
 
 
+-> URL's productivas
+
+```
+https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository
+https://docs.github.com/es/repositories/releasing-projects-on-github/managing-releases-in-a-repository
+https://github.com/JAMO187/git-github/tree/main/Paquete
+https://pypi.org/project/Flask-API/
+https://www.npmjs.com/package/express
+https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request
+https://cli.github.com/manual/gh
+https://cli.github.com/
+https://gist.github.com/
+https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+https://shields.io/badges
+https://www.markdownguide.org/getting-started/
+https://pypi.org/
+https://www.w3schools.com/python/python_ref_exceptions.asp
+```
+
 
 
